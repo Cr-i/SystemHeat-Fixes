@@ -1,0 +1,30 @@
+{
+  "NAME": "SystemHeat-Fixes",
+  "URL": "https://raw.githubusercontent.com/Cr-i/SystemHeat-Fixes/main/GameData/SystemHeatFixes/Versioning/SystemHeatFixes.version",
+  "DOWNLOAD": "https://github.com/Cr-i/SystemHeat-Fixes/releases",
+  "GITHUB": {
+    "USERNAME": "Cr-i",
+    "REPOSITORY": "SystemHeat-Fixes"
+  },
+  "VERSION": {
+    "MAJOR": 1,
+    "MINOR": 0,
+    "PATCH": 0,
+    "BUILD": 0
+  },
+  "KSP_VERSION": {
+    "MAJOR": 1,
+    "MINOR": 12,
+    "PATCH": 5
+  },
+  "KSP_VERSION_MIN": {
+    "MAJOR": 1,
+    "MINOR": 11,
+    "PATCH": 0
+  },
+  "KSP_VERSION_MAX": {
+    "MAJOR": 1,
+    "MINOR": 12,
+    "PATCH": 99
+  }
+}
